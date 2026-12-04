@@ -52,7 +52,7 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 	color: transparent;
 }
 #sidebar nav a { font-family: "Inter", sans-serif; letter-spacing: 0.18em; }
-#sidebar nav a:before { background: var(--grad); }
+#sidebar nav a:before { background: rgba(255, 255, 255, 0.08); }
 #sidebar nav a.active:after { background: var(--grad); }
 #sidebar .sidebar-cta { margin-top: 2.5em; }
 #sidebar .sidebar-cta .button { width: 100%; text-align: center; }
@@ -307,6 +307,9 @@ ul.contact > li h3 { font-family: "Inter", sans-serif; letter-spacing: 0.15em; }
 
 /* ---------- Responsive ---------- */
 @media screen and (max-width: 1280px) {
+	/* Sidebar turns into a slim top bar here: keep only the nav links. */
+	#sidebar .brand, #sidebar .sidebar-cta { display: none; }
+	#sidebar > .inner { justify-content: center; }
 	.project-card.featured { flex-direction: column; }
 	.project-card.featured .shot { min-height: 0; aspect-ratio: 16 / 10; }
 	.project-card.featured .body { padding: 1.5em 1.6em 1.6em; }
