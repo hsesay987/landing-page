@@ -15,6 +15,7 @@
 	--magenta: #b74e91;
 	--accent: #c49bff;
 	--grad: linear-gradient(135deg, #8a6cf0 0%, #d16bb0 100%);
+	--hero-grad: linear-gradient(135deg, #4f8cff 0%, #8a6cf0 100%);
 	--radius: 16px;
 }
 
@@ -32,7 +33,7 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 /* ---------- Sidebar ---------- */
 #sidebar {
 	background-color: var(--bg-deep);
-	background-image: linear-gradient(180deg, rgba(94, 66, 166, 0.35), rgba(183, 78, 145, 0.15));
+	background-image: linear-gradient(180deg, rgba(79, 140, 255, 0.2), rgba(94, 66, 166, 0.35));
 	border-right: 1px solid var(--border);
 }
 #sidebar .brand {
@@ -46,14 +47,14 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 	color: #fff;
 }
 #sidebar .brand span {
-	background: var(--grad);
+	background: var(--hero-grad);
 	-webkit-background-clip: text;
 	background-clip: text;
 	color: transparent;
 }
 #sidebar nav a { font-family: "Inter", sans-serif; letter-spacing: 0.18em; }
 #sidebar nav a:before { background: rgba(255, 255, 255, 0.08); }
-#sidebar nav a.active:after { background: var(--grad); }
+#sidebar nav a.active:after { background: var(--hero-grad); }
 #sidebar .sidebar-cta { margin-top: 2.5em; }
 #sidebar .sidebar-cta .button { width: 100%; text-align: center; }
 
@@ -78,9 +79,13 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 #intro {
 	background-color: var(--bg);
 	background-image:
-		radial-gradient(60% 60% at 85% 10%, rgba(183, 78, 145, 0.45), transparent 60%),
+		radial-gradient(60% 60% at 85% 10%, rgba(79, 140, 255, 0.4), transparent 60%),
 		radial-gradient(55% 55% at 10% 90%, rgba(80, 82, 181, 0.5), transparent 60%),
-		radial-gradient(40% 40% at 60% 60%, rgba(94, 66, 166, 0.45), transparent 70%);
+		radial-gradient(40% 40% at 60% 60%, rgba(124, 92, 230, 0.4), transparent 70%);
+}
+#intro .button.primary {
+	background: var(--hero-grad) !important;
+	box-shadow: 0 8px 24px rgba(79, 140, 255, 0.35) !important;
 }
 #intro .eyebrow {
 	display: inline-flex;
@@ -104,7 +109,7 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 	margin-bottom: 0.35em;
 }
 #intro h1 .grad {
-	background: var(--grad);
+	background: var(--hero-grad);
 	-webkit-background-clip: text;
 	background-clip: text;
 	color: transparent;
@@ -128,8 +133,20 @@ h1, h2, h3, h4 { font-family: "Space Grotesk", "Inter", Arial, sans-serif; lette
 	background: var(--surface);
 	backdrop-filter: blur(6px);
 }
-.stats strong { display: block; font-family: "Space Grotesk", sans-serif; font-size: 1.8em; line-height: 1.1; color: #fff; }
-.stats span { font-size: 0.8em; color: var(--muted); }
+.stats li > span:not(.stat-icon) { display: block; font-size: 0.8em; line-height: 1.4; color: var(--muted); }
+.stats .stat-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.4em; height: 2.4em;
+	margin-bottom: 0.7em;
+	border-radius: 12px;
+	background: var(--hero-grad);
+	box-shadow: 0 6px 18px rgba(91, 108, 255, 0.35);
+	color: #fff;
+	font-size: 0.95em;
+}
+.stats .stat-icon:before { line-height: 1; }
 
 /* ---------- Section headings ---------- */
 .section-head { margin-bottom: 2.5em; }
