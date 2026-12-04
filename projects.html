@@ -1,11 +1,16 @@
-<!DOCTYPE HTML>
-<html lang="">
+<!DOCTYPE html>
+<html lang="en">
 	<head>
-		<title>Projects - Hassan Sesay</title>
+		<title>Projects · Hassan Sesay</title>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<meta name="description" content="Projects done by Hassan Sesay">
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="description" content="Projects by Hassan Sesay: TopPic, client websites for Teekay Kares, Kindness Services and MENding Families, the Hustle mobile app, an EVV platform and more." />
+		<meta name="theme-color" content="#1f1733" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<link rel="stylesheet" href="assets/css/revamp.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
 	<body class="is-preload">
@@ -24,116 +29,230 @@
 
 	<!-- Wrapper -->
 	<div id="wrapper">
-
-		<!-- Main -->
 		<section id="main" class="wrapper">
 			<div class="inner">
 				<h1 class="major">Projects</h1>
-				<!-- One -->
+				<p class="page-intro">Products I've built and run, websites I've delivered for clients, and work from school and internships.</p>
 
-				<section id="one" class="wrapper style2 spotlights">
-					<section>
-						<a href="#" class="image"><img src="images/dashboard.png" alt="" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Home care Agency Management Platform with EVV</h2>
-								<h3>***CONFIDENTIAL: This is not Open Source***</h3>
-								<p>A comprehensive home care agency management platform designed to
-									streamline scheduling, client data, billing, and Electronic Visit
-									Verification (EVV) compliance. It includes role-based portals for system
-									administrators and agency users, with features for managing clients,
-									employees, visits, and invoices. The frontend is built with modern
-									React (Next.js) architecture and integrated with backend
-									services (Node.js, Express, PostgreSQL with Prisma). A key goal is future
-									integration with platforms like Sandata to sync visit data for state
-									reporting and continuity if agencies migrate away. The system is being
-									developed with scalability, compliance, and ease of use in mind.</p>
-								<ul class="actions">
-									<li><a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI5afndV5qCmeHHkQ?e=S6PqLq" class="button">See Project Info</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					<section>
-						<a href="#" class="image"><img src="images/hustle.png" alt="" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Hustle (Mobile Application)</h2>
-								<p>Multi-Award winning React Native based mobile application for users to
-									accept and/or hire other user(s) gig work/job listings. Developed using
-									Supabase and AWS S3. Designed backend data models with Drizzle ORM,
-									implemented secure login and job filters.</p>
-								<ul class="actions">
-									<li><a href="https://docs.google.com/presentation/d/1ng22ixeZbtEHr_hgU8uo_69zhwl0LTP5e4WjglzT9H4/edit?usp=sharing" class="button">See App Scope</a></li>
-								</ul>
-								<ul class="actions">
-									<li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7323815129463013376/" class="button">See Award Post</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					<section>
-						<a href="#" class="image"><img src="images/spotify.png" alt="" data-position="top center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Spotify Music Recommendation Machine Learning Project</h2>
-								<p>Application used to analyze user listening patterns and recommend music
-									based on time-of-day with Spotify API. Built a KNN-based recommendation
-									engine using Python with import libraries pandas and Scikit-learn</p>
-								<ul class="actions">
-									<li><a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI6smT4-ZOrDopHeA?e=gvaqeW" class="button">See Project Scope</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					<section>
-						<a href="#" class="image"><img src="images/unitycare.png" alt="" data-position="25% 25%" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Website for Home Transport Company</h2>
-								<p> Designed and developed a responsive, user-friendly website for a company
-									offering home care and non-emergency medical transport services. The
-									website serves as a central platform for clients to learn about
-									available services, book appointments, and contact support.</p>
-								<ul class="actions">
-									<li><a href="https://github.com/hsesay987/UnityCare" class="button">View Website Frontend</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					<section>
-						<a href="#" class="image"><img src="images/github.png" alt="" data-position="25% 25%" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Open Source Projects</h2>
-								<p> In addition to all of these projects I've developed, I have various Open Source
-									projects to view on my Github Profile, click the button below to go to my page.</p>
-								<ul class="actions">
-									<li><a href="https://github.com/hsesay987" class="button">See Projects</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-				</section>
-			</div>
+				<ul class="filters" role="toolbar" aria-label="Filter projects">
+					<li><button type="button" data-filter="all" aria-pressed="true">All</button></li>
+					<li><button type="button" data-filter="product" aria-pressed="false">Products</button></li>
+					<li><button type="button" data-filter="client" aria-pressed="false">Client websites</button></li>
+					<li><button type="button" data-filter="data" aria-pressed="false">Data &amp; ML</button></li>
+				</ul>
 
-			<!-- Footer -->
-			<footer id="footer" class="wrapper alt">
-				<div class="inner">
-					<ul class="menu">
-						<li>&copy; Untitled. All rights reserved.</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
-					</ul>
+				<div class="project-grid">
+
+					<!-- TopPic -->
+					<article class="project-card featured" id="toppic" data-cat="product">
+						<a href="https://toppic.io" class="shot" target="_blank" rel="noopener">
+							<span class="badge live">Live product</span>
+							<img src="images/toppic.jpg" alt="TopPic home page" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Founder &amp; full stack developer</p>
+							<h3>TopPic: draft anything, choose the top pic</h3>
+							<p>A game platform for drafting teams on any topic, from NBA legends and NFL stars to superheroes, anime and movies. Pick a topic, pick how to draft it, and an AI judge reads every roster and explains who won.</p>
+							<ul class="highlights">
+								<li>Many draft formats: snake, auction, loadout, positions, blind rank, spin and keep-or-delete, plus trivia, daily quizzes and party games</li>
+								<li>Real-time multiplayer rooms with join codes, so a group plays game after game without rejoining</li>
+								<li>AI judging with Claude, community-made topics, accounts and Stripe-powered Pro tiers</li>
+							</ul>
+							<ul class="tags">
+								<li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Express</li><li>Socket.IO</li>
+								<li>Prisma</li><li>PostgreSQL</li><li>Claude API</li><li>Stripe</li><li>Sentry</li>
+							</ul>
+							<ul class="links">
+								<li><a href="https://toppic.io" class="button primary small" target="_blank" rel="noopener">Play TopPic</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Teekay -->
+					<article class="project-card" id="teekay" data-cat="client">
+						<a href="https://teekaykares.com" class="shot" target="_blank" rel="noopener">
+							<span class="badge live">Live</span>
+							<img src="images/teekay.jpg" alt="Teekay Kares website" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Client website · Assisted living, Laurel MD</p>
+							<h3>Teekay Kares</h3>
+							<p>Rebuilt an assisted living home's Wix site by hand so the owners pay nothing for a site builder and get a faster page.</p>
+							<ul class="highlights">
+								<li>Services, About, Careers, Assisted Living, Referrals and Contact pages</li>
+								<li>Photo slideshows and gallery of the home, with map</li>
+								<li>Careers, referral and contact forms delivered by email; contact details edited in one place</li>
+							</ul>
+							<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>SEO</li><li>Netlify</li></ul>
+							<ul class="links">
+								<li><a href="https://teekaykares.com" class="button small" target="_blank" rel="noopener">Visit site</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Kindness -->
+					<article class="project-card" id="kindness" data-cat="client">
+						<a href="https://kindnessservices.com" class="shot" target="_blank" rel="noopener">
+							<span class="badge live">Live</span>
+							<img src="images/kindness.jpg" alt="Kindness Services website" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Client website · Home care, Harrisburg PA</p>
+							<h3>Kindness Services</h3>
+							<p>A ten-page site for a home and community care agency, built with no build step so any static host can run it for free.</p>
+							<ul class="highlights">
+								<li>Contact, referral, quick-apply and testimonial forms routed to the agency's inbox</li>
+								<li>Privacy-first: no analytics, self-hosted fonts, consent banner that honors Global Privacy Control</li>
+								<li>Security headers and Content-Security-Policy, plus written privacy, cookie and terms pages</li>
+							</ul>
+							<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>CSP</li><li>Netlify</li></ul>
+							<ul class="links">
+								<li><a href="https://kindnessservices.com" class="button small" target="_blank" rel="noopener">Visit site</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- MENding -->
+					<article class="project-card" id="mending" data-cat="client">
+						<a href="https://mendfamilies.com" class="shot" target="_blank" rel="noopener">
+							<span class="badge">Nonprofit</span>
+							<img src="images/mending.jpg" alt="MENding Families website" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Client web app · Nonprofit</p>
+							<h3>MENding Families</h3>
+							<p>A coded rebuild of a family-focused nonprofit's Wix site, with an admin area and a private team portal.</p>
+							<ul class="highlights">
+								<li>Admins manage events, team members and galleries; past events prompt photo uploads and publish automatically</li>
+								<li>Donation pledges with analytics: totals, monthly givers, funds, expenses and balances</li>
+								<li>Team portal with calendar, referrals, timesheet approvals, forms and announcements</li>
+							</ul>
+							<ul class="tags"><li>Next.js 15</li><li>React</li><li>Prisma</li><li>PostgreSQL</li><li>Tailwind</li></ul>
+							<ul class="links">
+								<li><a href="https://mendfamilies.com" class="button small" target="_blank" rel="noopener">Visit site</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- EVV -->
+					<article class="project-card" id="evv" data-cat="product">
+						<a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI5afndV5qCmeHHkQ?e=S6PqLq" class="shot" target="_blank" rel="noopener">
+							<span class="badge">Confidential</span>
+							<img src="images/dashboard.png" alt="Home care agency management dashboard" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Platform · Not open source</p>
+							<h3>Home Care Agency Platform with EVV</h3>
+							<p>Scheduling, client records, billing and Electronic Visit Verification compliance, with role-based portals for administrators and agency staff. Built for future sync with state systems such as Sandata.</p>
+							<ul class="tags"><li>Next.js</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Prisma</li></ul>
+							<ul class="links">
+								<li><a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI5afndV5qCmeHHkQ?e=S6PqLq" class="button small" target="_blank" rel="noopener">Project info</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Hustle -->
+					<article class="project-card" id="hustle" data-cat="product">
+						<a href="https://docs.google.com/presentation/d/1ng22ixeZbtEHr_hgU8uo_69zhwl0LTP5e4WjglzT9H4/edit?usp=sharing" class="shot" target="_blank" rel="noopener">
+							<span class="badge">Award winner</span>
+							<img src="images/hustle.png" alt="Hustle mobile app" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Mobile app</p>
+							<h3>Hustle</h3>
+							<p>Multi-award-winning React Native app for hiring and accepting gig work. Backend data models in Drizzle ORM, secure login and job filters.</p>
+							<ul class="tags"><li>React Native</li><li>Supabase</li><li>AWS S3</li><li>Drizzle ORM</li></ul>
+							<ul class="links">
+								<li><a href="https://docs.google.com/presentation/d/1ng22ixeZbtEHr_hgU8uo_69zhwl0LTP5e4WjglzT9H4/edit?usp=sharing" class="button small" target="_blank" rel="noopener">App scope</a></li>
+								<li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7323815129463013376/" class="button small" target="_blank" rel="noopener">Award post</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Unity Care -->
+					<article class="project-card" id="unitycare" data-cat="client">
+						<a href="https://github.com/hsesay987/UnityCare" class="shot" target="_blank" rel="noopener">
+							<img src="images/unitycare.png" alt="Unity Care website" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Client website · Care &amp; transport</p>
+							<h3>Unity Care</h3>
+							<p>Responsive site for a home care and non-emergency medical transport company, where clients learn about services, book appointments and contact support.</p>
+							<ul class="tags"><li>Web design</li><li>Responsive</li><li>Booking</li></ul>
+							<ul class="links">
+								<li><a href="https://github.com/hsesay987/UnityCare" class="button small" target="_blank" rel="noopener">View frontend</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- Spotify -->
+					<article class="project-card" id="spotify" data-cat="data">
+						<a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI6smT4-ZOrDopHeA?e=gvaqeW" class="shot" target="_blank" rel="noopener">
+							<img src="images/spotify.png" alt="Spotify recommendation project" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Machine learning</p>
+							<h3>Spotify Music Recommender</h3>
+							<p>Analyzes listening patterns through the Spotify API and recommends music by time of day with a KNN-based engine.</p>
+							<ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Spotify API</li></ul>
+							<ul class="links">
+								<li><a href="https://1drv.ms/p/s!AiMlTjOjglFgnYI6smT4-ZOrDopHeA?e=gvaqeW" class="button small" target="_blank" rel="noopener">Project scope</a></li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- GitHub -->
+					<article class="project-card" id="opensource" data-cat="data product">
+						<a href="https://github.com/hsesay987" class="shot contain" target="_blank" rel="noopener">
+							<img src="images/github.png" alt="GitHub" loading="lazy" />
+						</a>
+						<div class="body">
+							<p class="meta">Open source</p>
+							<h3>More on GitHub</h3>
+							<p>Naive Bayes from scratch, data cleaning and visualization, a stock chart app, games and more.</p>
+							<ul class="links">
+								<li><a href="https://github.com/hsesay987" class="button small" target="_blank" rel="noopener">See GitHub</a></li>
+							</ul>
+						</div>
+					</article>
 				</div>
-			</footer>
+			</div>
+		</section>
+	</div>
 
-			<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+	<!-- Footer -->
+	<footer id="footer" class="wrapper alt">
+		<div class="inner">
+			<ul class="menu">
+				<li>&copy; <span class="year">2026</span> Hassan Sesay</li><li>Design based on <a href="https://html5up.net">HTML5 UP</a></li>
+			</ul>
+		</div>
+	</footer>
 
+	<!-- Scripts -->
+	<script src="assets/js/jquery.min.js"></script>
+	<script src="assets/js/jquery.scrollex.min.js"></script>
+	<script src="assets/js/jquery.scrolly.min.js"></script>
+	<script src="assets/js/browser.min.js"></script>
+	<script src="assets/js/breakpoints.min.js"></script>
+	<script src="assets/js/util.js"></script>
+	<script src="assets/js/main.js"></script>
+	<script>
+		document.querySelectorAll(".year").forEach(function (el) { el.textContent = new Date().getFullYear(); });
+		(function () {
+			var buttons = document.querySelectorAll(".filters button");
+			var cards = document.querySelectorAll(".project-card");
+			buttons.forEach(function (btn) {
+				btn.addEventListener("click", function () {
+					var f = btn.getAttribute("data-filter");
+					buttons.forEach(function (b) { b.setAttribute("aria-pressed", b === btn ? "true" : "false"); });
+					cards.forEach(function (card) {
+						var cats = (card.getAttribute("data-cat") || "").split(" ");
+						card.hidden = !(f === "all" || cats.indexOf(f) !== -1);
+					});
+				});
+			});
+		})();
+	</script>
 	</body>
 </html>
